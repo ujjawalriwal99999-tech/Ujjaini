@@ -1,0 +1,6 @@
+{
+  "name": "Mini Planet",
+  "description": "Offline 3D spherical world creation, terrain sculpting, ocean, vegetation, city building, weather, and export studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

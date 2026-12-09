@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mini Planet</string>
+    <string name="tagline_studio">Offline 3D World Creation Studio</string>
+    <string name="offline_badge">100% Offline Engine</string>
+    <string name="action_create_planet">Create New Planet</string>
+    <string name="action_save">Save World</string>
+    <string name="action_export">Export</string>
+    <string name="action_reset_camera">Reset Camera</string>
+    <string name="error_corrupted_project">Unable to load world file. Backup may be corrupted.</string>
+    <string name="error_export_failed">Export failed. Please verify available device storage.</string>
+    <string name="error_low_memory">Low memory detected. Switched to optimized mesh quality.</string>
+</resources>
